@@ -319,7 +319,7 @@ export function AyudaCv() {
         <h2>4. Proceso iterativo (preguntas, respuestas y refinamientos):</h2>
 
         <p className="mejorar-prompts__lead">
-          Este ejercicio se refinó en cuatro rondas de preguntas, verificación
+          Este ejercicio se refinó en cinco rondas de preguntas, verificación
           de consistencia entre documentos y filtro de honestidad antes de
           generar las versiones finales. Despliega cada ronda para revisar el
           proceso completo:
@@ -1169,6 +1169,163 @@ export function AyudaCv() {
               </div>
             </div>
           </details>
+
+          <details className="mejorar-prompts__details">
+            <summary className="mejorar-prompts__summary">
+              Ronda 5: Métricas propias verificadas de Teravision y depuración
+              final (sin DynamoDB ni Cognito)
+            </summary>
+
+            <div className="mejorar-prompts__details-body">
+              <div className="mejorar-prompts__turn mejorar-prompts__turn--user">
+                <span className="mejorar-prompts__turn-tag">
+                  Mi aporte — perfil técnico verificado (Teravision)
+                </span>
+
+                <p>
+                  Me pasaron esto, sólo que la parte de dynamo no es lo que
+                  quiero, porque no lo hice si lo está poniendo.
+                </p>
+
+                <p>
+                  <strong>
+                    Resumen verificado de APMMUSIC (Teravision Technologies ·
+                    2021 – 2025):
+                  </strong>
+                </p>
+
+                <ul className="mejorar-prompts__bullets">
+                  <li>
+                    <p>
+                      <strong>Cifras reales del proyecto:</strong> ~4 años en el
+                      proyecto · 300+ tickets de Jira · ~390 commits y 125+ PRs
+                      integrados · ~30.000 líneas de código.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      <strong>Alcance verificado:</strong> Contribuidor
+                      principal del área core de Proyectos (140+ tickets),
+                      ownership del frontend de Proyectos Colaborativos,
+                      descargas con plantillas dinámicas en SendGrid, Búsquedas
+                      Recientes/Guardadas, mejoras de rendimiento y 200+
+                      defectos de QA/beta resueltos.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      <strong>Evaluación de perfil técnico:</strong> Frontend
+                      Engineer mid-level sólido, cerca de senior.
+                    </p>
+                  </li>
+                </ul>
+
+                <p>
+                  Eso corresponde a mi cuenta corporativa en Teravision. No sé
+                  si esta info esté más afinada.
+                </p>
+              </div>
+
+              <div className="mejorar-prompts__turn">
+                <span className="mejorar-prompts__turn-tag">
+                  IA — validación y filtro de veracidad
+                </span>
+
+                <p>
+                  Sí, esta información está{" "}
+                  <strong>
+                    mucho más afinada y es oro puro para tu CV
+                  </strong>
+                  , porque proviene directamente de tu historial en Teravision y
+                  respalda con números reales tu paso por la empresa sin
+                  atribuirte métricas ajenas.
+                </p>
+
+                <ul className="mejorar-prompts__bullets">
+                  <li>
+                    <p>
+                      <strong>Tus propias métricas verificadas:</strong> Ahora
+                      puedes respaldar tu etapa en APMMUSIC con cifras 100 %
+                      tuyas: <strong>300+ tickets de Jira completados</strong>,{" "}
+                      <strong>200+ defectos de QA/beta resueltos</strong>,{" "}
+                      <strong>~390 commits y 125+ PRs integrados</strong>, y
+                      liderazgo en el área de{" "}
+                      <strong>Proyectos (140+ tickets)</strong>. Para un
+                      reclutador de EE. UU., eso demuestra constancia y
+                      capacidad de entrega sostenida durante 4 años.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      <strong>
+                        Coherencia total en tu evolución profesional:
+                      </strong>{" "}
+                      La evaluación interna al final (
+                      <em>
+                        &ldquo;Frontend Engineer mid-level sólido, cerca de
+                        senior&rdquo;
+                      </em>{" "}
+                      en 2021–2025) encaja de forma natural y honesta con tu
+                      historia: consolidaste un nivel Semi-Senior muy fuerte en
+                      Teravision y diste el salto a{" "}
+                      <strong>Senior Frontend Developer</strong> en Banco
+                      Exterior en 2026 (donde además superaste por completo las
+                      áreas de mejora de aquella etapa, pasando a liderar
+                      arquitectura y 124+ suites de pruebas).
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      <strong>Filtro estricto de veracidad:</strong> Eliminamos
+                      por completo <strong>DynamoDB</strong> (y{" "}
+                      <strong>CloudFormation</strong>, salvo que me indiques lo
+                      contrario), conservando <strong>SendGrid</strong>{" "}
+                      (plantillas dinámicas) y <strong>AWS Cognito</strong>{" "}
+                      (integración de tokens en llamadas API y simplificación del
+                      flujo eliminando la dependencia de SSR).
+                    </p>
+                  </li>
+                </ul>
+
+                <p>
+                  ¿Confirmas que la parte de <strong>AWS Cognito</strong>{" "}
+                  (tokens en las llamadas API) también la trabajaste tú para
+                  dejarla incluida, y te genero de una vez los{" "}
+                  <strong>PDF y Markdown actualizados</strong> (en inglés y
+                  español)?
+                </p>
+              </div>
+
+              <div className="mejorar-prompts__turn mejorar-prompts__turn--user">
+                <span className="mejorar-prompts__turn-tag">Mi respuesta</span>
+
+                <p>la quitas también... y me das el cv definitivo.</p>
+              </div>
+
+              <div className="mejorar-prompts__turn mejorar-prompts__turn--user">
+                <span className="mejorar-prompts__turn-tag">
+                  Mi corrección
+                </span>
+
+                <p>
+                  PrimaryBid y CreatorSpace son otros proyectos externos tal
+                  cual apm y los otros, los únicos internos son RAMS y You Click
+                  and Train
+                </p>
+              </div>
+
+              <div className="mejorar-prompts__turn">
+                <span className="mejorar-prompts__turn-tag">IA</span>
+
+                <p>
+                  Corrigiendo esa distinción en las cuatro versiones (PDF y
+                  Markdown en inglés y español) para separar claramente los
+                  proyectos externos de clientes (PrimaryBid y CreatorSpace) de
+                  los productos internos (You Click and Train y RAMS).
+                </p>
+              </div>
+            </div>
+          </details>
         </div>
       </section>
 
@@ -1178,11 +1335,10 @@ export function AyudaCv() {
         </h2>
 
         <p className="mejorar-prompts__lead">
-          Ya tienes las cuatro entregas listas: los dos archivos en PDF y las dos
-          versiones en Markdown (<code>CV_Rene_Rivas_Senior_Frontend_EN.md</code>{" "}
-          y <code>CV_Rene_Rivas_Desarrollador_Frontend_ES.md</code>). Alterna
-          entre ambas versiones finales (con datos de contacto anonimizados para
-          el repositorio):
+          Listo: tanto los PDF como los archivos Markdown quedaron actualizados
+          con tus cifras verificadas de Teravision y 100 % libres de DynamoDB y
+          Cognito. Alterna entre ambas versiones finales (con datos de contacto
+          anonimizados para el repositorio):
         </p>
 
         <div
@@ -1400,40 +1556,46 @@ export function AyudaCv() {
                     APMMUSIC — U.S. B2B Media Licensing SaaS (React, Next.js,
                     TypeScript, Redux):
                   </strong>{" "}
-                  Core frontend engineer on a large Next.js/React monorepo
-                  across a full platform redesign, public beta, and major
-                  release:
+                  Core frontend engineer across a 4-year tenure (
+                  <strong>
+                    300+ Jira tickets, 125+ merged PRs, 200+ QA/beta defects
+                    resolved
+                  </strong>
+                  ) spanning a full platform redesign, public beta, and major
+                  version launch:
                 </p>
                 <ul className="mejorar-prompts__subbullets">
                   <li>
                     <p>
-                      <em>Projects &amp; Performance:</em> Built the core
-                      Projects and nested Sub-Projects architecture (folder
-                      hierarchy, multi-select bulk actions toolbar, end-to-end
-                      item comments, Redux state/selectors, and dynamic SendGrid
-                      download email templates) and improved large-project
-                      performance via on-demand track version loading,
-                      server-side ordering, and pagination.
+                      <em>Projects &amp; Performance:</em> Main frontend
+                      contributor to the core Projects area (
+                      <strong>140+ tickets</strong>)—building nested
+                      sub-projects, Redux state/selectors, a multi-select bulk
+                      actions toolbar with unit tests, end-to-end item comments,
+                      and keyword validation—while optimizing large projects via
+                      on-demand track version loading, backend ordering, and
+                      pagination.
                     </p>
                   </li>
                   <li>
                     <p>
-                      <em>Collaborative Projects:</em> Built the Google
-                      Docs-style team collaboration frontend from
-                      scratch—including a two-step member invitation flow,
-                      role-based permissions (owner vs. contributor
-                      restrictions), threaded comment sidebars, notifications
-                      center UI, and responsive desktop/tablet/mobile layouts.
+                      <em>Collaborative Projects:</em> Built nearly the entire
+                      team-collaboration module from scratch, including a
+                      two-step member invitation flow, role-based permissions
+                      (owner vs. contributor drag-and-drop/move restrictions),
+                      comment sidebars, and secure token-based shared links.
                     </p>
                   </li>
                   <li>
                     <p>
-                      <em>Migration &amp; Quality:</em> Led the
+                      <em>Downloads, Search &amp; Quality:</em> Built the
+                      multi-format/stems download experience with dynamic{" "}
+                      <strong>SendGrid</strong> email templates, implemented
+                      Recent &amp; Saved Searches, led the
                       JavaScript-to-TypeScript migration of the collaborative
                       module, replaced legacy Formik/Yup forms with custom
-                      in-house TypeScript validation, wrote unit tests (Jest /
-                      React Testing Library), and established a direct QA
-                      communication channel that accelerated defect resolution.
+                      TypeScript validation, and established a direct QA channel
+                      that accelerated defect resolution.
                     </p>
                   </li>
                 </ul>
@@ -1477,17 +1639,18 @@ export function AyudaCv() {
               <li>
                 <p>
                   <strong>
-                    Internal Platforms &amp; Architecture (
-                    <code>You Click and Train</code>, <code>RAMS</code>,{" "}
-                    <code>PrimaryBid</code>, <code>CreatorSpace</code>):
+                    Client &amp; Internal Platforms (
+                    <code>PrimaryBid</code>, <code>CreatorSpace</code>,{" "}
+                    <code>You Click and Train</code>, <code>RAMS</code>):
                   </strong>{" "}
-                  Defined Next.js App Router directory structures, SSR patterns,
-                  and Shadcn/UI component workflows for{" "}
-                  <em>You Click and Train</em> (AI-assisted sports coaching
-                  marketplace); built <em>RAMS</em> (automated resource
-                  allocation platform matching bench engineers to client tech
-                  stacks); and delivered responsive Vue.js/Nuxt.js modules for{" "}
-                  <em>PrimaryBid</em> and <em>CreatorSpace</em>.
+                  Delivered responsive Vue.js/Nuxt.js modules and API
+                  integrations for external client platforms (
+                  <em>PrimaryBid</em>, <em>CreatorSpace</em>); defined Next.js
+                  App Router directory structures, SSR patterns, and Shadcn/UI
+                  workflows for internal product <em>You Click and Train</em>{" "}
+                  (AI-assisted sports coaching platform); and built{" "}
+                  <em>RAMS</em> (internal automated talent allocation system
+                  matching bench engineers to client tech stacks).
                 </p>
               </li>
             </ul>
@@ -1767,41 +1930,46 @@ export function AyudaCv() {
                     APMMUSIC — Plataforma SaaS B2B de Licenciamiento Musical de
                     EE. UU. (React, Next.js, TypeScript, Redux):
                   </strong>{" "}
-                  Desarrollador frontend principal dentro de un monorepo
-                  Next.js/React durante el rediseño integral de la plataforma,
-                  beta pública y lanzamiento de versión mayor:
+                  Desarrollador frontend principal durante 4 años (
+                  <strong>
+                    300+ tickets de Jira, 125+ PRs integrados, 200+ defectos de
+                    QA/beta resueltos
+                  </strong>
+                  ) abarcando el rediseño integral de la plataforma, beta
+                  pública y lanzamiento de versión mayor:
                 </p>
                 <ul className="mejorar-prompts__subbullets">
                   <li>
                     <p>
-                      <em>Gestión de Proyectos y Rendimiento:</em> Desarrollé la
-                      arquitectura del módulo de Proyectos y Subproyectos
-                      anidados (jerarquía de carpetas, barra de acciones masivas
-                      multi-selección, comentarios por ítem, estado/selectores
-                      en Redux y plantillas dinámicas de correo en SendGrid para
-                      descargas), optimizando proyectos pesados mediante carga
-                      bajo demanda de versiones de pistas, ordenamiento en
-                      servidor y paginación.
+                      <em>Proyectos y Rendimiento:</em> Contribuidor principal
+                      del área core de Proyectos (<strong>140+ tickets</strong>
+                      )—desarrollando subproyectos anidados, estado/selectores en
+                      Redux, barra de acciones masivas multi-selección con
+                      pruebas unitarias, comentarios por ítem y validación de
+                      palabras clave—optimizando proyectos grandes mediante
+                      carga bajo demanda de versiones de pistas, ordenamiento en
+                      backend y paginación.
                     </p>
                   </li>
                   <li>
                     <p>
-                      <em>Proyectos Colaborativos:</em> Construí desde cero el
-                      módulo frontend de colaboración en tiempo real (estilo
-                      Google Docs), incluyendo flujo de invitación en dos pasos,
-                      permisos por rol (restricciones entre propietario y
-                      colaborador), barra lateral de comentarios anidados, centro
-                      de notificaciones y diseño responsive para escritorio,
-                      tablet y móvil.
+                      <em>Proyectos Colaborativos:</em> Construí prácticamente
+                      todo el frontend de colaboración en equipo desde cero,
+                      incluyendo flujo de invitación en dos pasos, permisos por
+                      rol (restricciones de drag-and-drop y movimiento entre
+                      propietario y colaborador), barra lateral de comentarios y
+                      acceso compartido mediante enlaces seguros con token.
                     </p>
                   </li>
                   <li>
                     <p>
-                      <em>Migración y Calidad:</em> Lideré la migración de
+                      <em>Descargas, Búsqueda y Calidad:</em> Desarrollé el
+                      flujo de descargas (formatos y stems) con plantillas
+                      dinámicas en <strong>SendGrid</strong>, implementé
+                      Búsquedas Recientes y Guardadas, lideré la migración de
                       JavaScript a TypeScript del módulo colaborativo, sustituí
                       formularios heredados (Formik/Yup) por validaciones
-                      custom en TypeScript, desarrollé pruebas unitarias (Jest /
-                      React Testing Library) y creé un canal directo con QA que
+                      custom en TypeScript y creé un canal directo con QA que
                       agilizó el cierre de incidencias.
                     </p>
                   </li>
@@ -1845,18 +2013,18 @@ export function AyudaCv() {
               <li>
                 <p>
                   <strong>
-                    Plataformas Internas y Arquitectura (
-                    <code>You Click and Train</code>, <code>RAMS</code>,{" "}
-                    <code>PrimaryBid</code>, <code>CreatorSpace</code>):
+                    Proyectos Externos e Internos (
+                    <code>PrimaryBid</code>, <code>CreatorSpace</code>,{" "}
+                    <code>You Click and Train</code>, <code>RAMS</code>):
                   </strong>{" "}
-                  Definí la estructura de directorios, patrones SSR en Next.js
-                  App Router y bloques Shadcn/UI para{" "}
-                  <em>You Click and Train</em> (gestor deportivo construido con
-                  flujos asistidos por IA); desarrollé <em>RAMS</em> (sistema
-                  automatizado de asignación de talento técnico según stack para
-                  reemplazar hojas de cálculo); e implementé módulos responsive
-                  en Vue.js/Nuxt.js para <em>PrimaryBid</em> y{" "}
-                  <em>CreatorSpace</em>.
+                  Desarrollé módulos responsive e integraciones API en
+                  Vue.js/Nuxt.js para clientes externos (<em>PrimaryBid</em>,{" "}
+                  <em>CreatorSpace</em>); definí la estructura de directorios,
+                  patrones SSR en Next.js App Router y bloques Shadcn/UI para el
+                  producto interno <em>You Click and Train</em> (gestor
+                  deportivo construido con flujos asistidos por IA); y desarrollé{" "}
+                  <em>RAMS</em> (sistema interno de asignación automatizada de
+                  talento según stack para reemplazar hojas de cálculo).
                 </p>
               </li>
             </ul>
