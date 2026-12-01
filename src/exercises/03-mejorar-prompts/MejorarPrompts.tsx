@@ -23,7 +23,7 @@ const SUB_EXERCISES: readonly SubExerciseTab[] = [
   {
     id: "cv",
     label: "1. Ayúdame con mi CV",
-    status: "pending",
+    status: "completed",
     Component: AyudaCv,
   },
   {
@@ -35,16 +35,16 @@ const SUB_EXERCISES: readonly SubExerciseTab[] = [
   {
     id: "salud",
     label: "3. Dame consejos de salud",
-    status: "in-progress",
+    status: "completed",
     Component: ConsejosSalud,
   },
 ];
 
 export function MejorarPrompts() {
-  const [activeTabId, setActiveTabId] = useState<string>("viajes");
+  const [activeTabId, setActiveTabId] = useState<string>("cv");
 
   const activeTab =
-    SUB_EXERCISES.find((tab) => tab.id === activeTabId) ?? SUB_EXERCISES[1];
+    SUB_EXERCISES.find((tab) => tab.id === activeTabId) ?? SUB_EXERCISES[0];
   const ActiveComponent = activeTab.Component;
 
   return (
